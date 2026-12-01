@@ -1,40 +1,64 @@
-# Mohamed Abdelnaby — Videographer & Editor Portfolio
+<p align="center">
+  <img src="docs/readme-banner.svg" width="100%" alt="Mohamed Abdelnaby video portfolio banner" />
+</p>
 
-A bilingual-ready, single-page portfolio for Mohamed Abdelnaby, presenting video production, editing, brand films, advertising work, and selected creative projects.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=DM+Mono&weight=600&size=18&duration=2600&pause=900&color=168DA8&center=true&vCenter=true&width=780&lines=Videography+%26+Editing;Brand+films%2C+ads%2C+and+short-form+content;From+first+frame+to+final+cut" alt="Animated video portfolio tagline" />
+</p>
 
-## Purpose
+<p align="center">
+  <img src="assets/figure-profile.png" width="220" alt="Mohamed Abdelnaby profile visual" />
+</p>
 
-The site is designed as a visual portfolio rather than a general business website. It prioritizes project playback, clear creative positioning, responsive navigation, and a compact presentation of selected work.
+<p align="center">
+  <a href="https://github.com/Ka2410/mohamed-Abdelnaby/actions"><img src="https://img.shields.io/badge/Static%20Checks-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="Quality workflow" /></a>
+  <a href="https://github.com/Ka2410/mohamed-Abdelnaby"><img src="https://img.shields.io/badge/Source-Repository-171717?style=for-the-badge&logo=github&logoColor=white" alt="Source repository" /></a>
+</p>
 
-## Current implementation
+## 🎬 The Portfolio
+
+A bilingual-ready, single-page portfolio for **Mohamed Abdelnaby**, presenting video production, editing, brand films, advertising work, and selected creative projects.
+
+The design is intentionally visual: the work itself leads, while concise copy and clear navigation provide context.
+
+## 🖼️ Selected Visuals
+
+<p align="center">
+  <img src="assets/projects/al-halabi-shawarma.jpg" width="31%" alt="Al Halabi food brand visual" />
+  <img src="assets/projects/power-111-promo.jpg" width="31%" alt="Power 111 promotional visual" />
+  <img src="assets/projects/scorpio-streetwear-ad.jpg" width="31%" alt="Scorpio streetwear campaign visual" />
+</p>
+
+<details>
+  <summary><strong>More creative work</strong></summary>
+  <p align="center">
+    <img src="assets/projects/brand-makers-reel.jpg" width="31%" alt="Brand Makers reel visual" />
+    <img src="assets/projects/koko-opening-soon.jpg" width="31%" alt="Koko opening campaign visual" />
+    <img src="assets/projects/asg-chillout-promo.jpg" width="31%" alt="ASG Chillout promo visual" />
+  </p>
+</details>
+
+## 🧱 Current Implementation
 
 - Single-page experience with multiple in-page views.
 - English and Arabic language direction support.
 - Project gallery with video and poster assets.
 - Responsive layout for desktop and mobile.
-- Custom visual system using Manrope, DM Mono, and IBM Plex Sans Arabic.
+- Manrope, DM Mono, and IBM Plex Sans Arabic typography.
 - Inline HTML, CSS, and JavaScript currently live in `index.html`.
 
-## Technology
+## 🔀 How the Site Works
 
-- HTML5.
-- CSS3.
-- Vanilla JavaScript.
-- Browser storage for language preference.
-- Locally stored project media.
-- Google Fonts for typography.
-
-## Repository structure
-
-```text
-.
-├── assets/
-│   ├── projects/       # Project videos and poster/thumbnail images
-│   └── ...             # Portraits, identity, and supporting media
-└── index.html          # Portfolio structure, styles, and interactions
+```mermaid
+flowchart LR
+    A[Visitor] --> B[Single-page shell]
+    B --> C[Navigation and language state]
+    B --> D[Project gallery]
+    D --> E[Poster / video media]
+    B --> F[Contact route]
 ```
 
-## Run locally
+## ▶️ Run Locally
 
 The project is static and does not require npm for a basic preview.
 
@@ -42,28 +66,18 @@ The project is static and does not require npm for a basic preview.
 python -m http.server 8080
 ```
 
-Open http://localhost:8080.
+Open http://localhost:8080. Keep the complete `assets/` directory alongside the page when previewing or deploying.
 
-A static HTTP server is recommended for consistent browser behavior. Ensure the complete `assets/` directory is included when deploying.
+## 🎥 Media Performance Notes
 
-## Media and performance notes
+- Keep a poster image available for every video.
+- Use efficient encoding and mobile-friendly dimensions.
+- Avoid downloading every video immediately at page load.
+- Test playback on mobile networks and browsers that restrict autoplay.
+- Preserve captions or descriptive context for important work.
 
-Video assets are a major part of this portfolio. Before release:
+## © Credits & Usage
 
-- Keep poster images available for every video.
-- Prefer efficient video encoding and provide mobile-friendly dimensions.
-- Avoid downloading every project video immediately on page load.
-- Verify playback on mobile data, low-power devices, and browsers with autoplay restrictions.
-- Preserve captions or descriptive text for work where context is important.
+Keep client ownership, contributor credits, music licenses, footage rights, and asset permissions accurate. Do not redistribute private client deliverables or licensed media without permission.
 
-## Ownership and credits
-
-The portfolio presents Mohamed Abdelnaby's creative work. Keep project ownership, client permissions, music licenses, footage rights, and contributor credits accurate. Do not redistribute private client deliverables or licensed music without permission.
-
-## Maintenance checklist
-
-- Test English and Arabic layouts after content edits.
-- Check every project video and poster path.
-- Verify keyboard focus and reduced-motion behavior.
-- Keep media sizes reasonable and avoid committing temporary exports or source caches.
-- Add a confirmed public domain and absolute social-preview metadata when the production URL is known.
+<p align="center"><sub>Every cut should carry a clear idea.</sub></p>
